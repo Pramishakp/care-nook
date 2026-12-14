@@ -1,0 +1,288 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Care Nook — Guided Step</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="61b7a5ec5cfa55ab===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#3C1831',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#552D47',
+        'light-on-primary-container': '#CA95B4',
+        'light-secondary': '#406658',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C2ECDA',
+        'light-on-secondary-container': '#466C5E',
+        'light-tertiary': '#152A06',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#2A401A',
+        'light-on-tertiary-container': '#92AC7B',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FEF9F2',
+        'light-on-background': '#1D1C17',
+        'light-surface': '#FEF9F2',
+        'light-surface-dim': '#DED9D3',
+        'light-surface-bright': '#FEF9F2',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8F3EC',
+        'light-surface-container': '#F2EDE6',
+        'light-surface-container-high': '#ECE7E1',
+        'light-surface-container-highest': '#E7E2DB',
+        'light-on-surface': '#1D1C17',
+        'light-surface-variant': '#EFDEE5',
+        'light-on-surface-variant': '#4F4449',
+        'light-outline': '#81747A',
+        'light-outline-variant': '#D2C2C9',
+        'light-inverse-surface': '#32302C',
+        'light-inverse-on-surface': '#F5F0E9',
+        'light-inverse-primary': '#EEB6D7',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#EEB6D7',
+        'dark-on-primary': '#4A233D',
+        'dark-primary-container': '#552D47',
+        'dark-on-primary-container': '#CA95B4',
+        'dark-secondary': '#A6CFBF',
+        'dark-on-secondary': '#0F372B',
+        'dark-secondary-container': '#284E41',
+        'dark-on-secondary-container': '#95BEAE',
+        'dark-tertiary': '#B4CF9C',
+        'dark-on-tertiary': '#213611',
+        'dark-tertiary-container': '#2A401A',
+        'dark-on-tertiary-container': '#92AC7B',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141310',
+        'dark-on-background': '#E7E2DB',
+        'dark-surface': '#141310',
+        'dark-surface-dim': '#141310',
+        'dark-surface-bright': '#3B3934',
+        'dark-surface-container-lowest': '#0F0E0A',
+        'dark-surface-container-low': '#1D1C17',
+        'dark-surface-container': '#21201B',
+        'dark-surface-container-high': '#2B2A26',
+        'dark-surface-container-highest': '#363530',
+        'dark-on-surface': '#E7E2DB',
+        'dark-surface-variant': '#4F4449',
+        'dark-on-surface-variant': '#D2C2C9',
+        'dark-outline': '#9B8D93',
+        'dark-outline-variant': '#4F4449',
+        'dark-inverse-surface': '#E7E2DB',
+        'dark-inverse-on-surface': '#32302C',
+        'dark-inverse-primary': '#7D506C',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"PT Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'headline-sm': ['17px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&amp;family=PT+Sans:wght@400;700&amp;family=PT+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+      font-variation-settings: 'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+    }
+    [hidden] { display: none !important; }
+    @view-transition { navigation: auto; }
+    @keyframes rnSlideInRight { from { opacity: 0; transform: translateX(22px); } to { opacity: 1; transform: translateX(0); } }
+    @keyframes rnSlideInLeft { from { opacity: 0; transform: translateX(-22px); } to { opacity: 1; transform: translateX(0); } }
+    main.rn-enter-right { animation: rnSlideInRight 0.24s cubic-bezier(0.22, 1, 0.36, 1) both; }
+    main.rn-enter-left { animation: rnSlideInLeft 0.24s cubic-bezier(0.22, 1, 0.36, 1) both; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-[390px] mx-auto bg-light-surface flex flex-col justify-between pb-gutter-xl">
+
+    <!-- Contextual Task Flow Header (No Bottom Nav) -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-md flex items-center justify-between border-b border-light-outline-variant bg-light-surface">
+      <a href="../ritual-nook-today/RitualNookToday.html" aria-label="Back to Today" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low">
+        <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">arrow_back</span>
+      </a>
+      <div class="text-center">
+        <span data-design-text-token="label-md" class="font-body text-label-md text-light-primary block">Evening Wash &amp; Scalp Oil</span>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Step 1 of 3</span>
+      </div>
+      <a href="../ritual-nook-today/RitualNookToday.html" class="text-light-on-surface-variant hover:text-light-primary px-gutter-sm py-gutter-xs">
+        <span data-design-text-token="label-md" class="font-body text-label-md">Skip</span>
+      </a>
+    </header>
+
+    <main class="flex-1 px-page-margin pt-gutter-xl flex flex-col gap-section">
+
+      <!-- Step Progress Bar -->
+      <div class="grid grid-cols-3 gap-gutter-xs" aria-label="Step progress">
+        <div class="h-1.5 rounded-full bg-light-primary"></div>
+        <div class="h-1.5 rounded-full bg-light-surface-container-highest"></div>
+        <div class="h-1.5 rounded-full bg-light-surface-container-highest"></div>
+      </div>
+
+      <!-- Active Step Card -->
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-surface-variant text-light-primary">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">spa</span>
+            <span data-design-text-token="label-md" class="font-body text-label-md">Scalp Massage</span>
+          </span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">05:00 recommended</span>
+        </div>
+
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary text-balance">
+          Part hair into 4 sections and mist scalp gently
+        </h1>
+
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+          Use fingertips—never nails—to massage in slow circles from temples to crown for 5 minutes.
+        </p>
+
+        <!-- In-App Timer Widget -->
+        <div class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-md">
+          <div>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant block">Step Timer</span>
+            <span id="timer-display" data-design-text-token="display-lg-mobile" class="font-mono text-display-lg-mobile text-light-primary tabular-nums">05:00</span>
+          </div>
+          <button id="timer-btn" type="button" onclick="toggleTimer()" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">timer</span>
+            <span id="timer-btn-label" data-design-text-token="label-md" class="font-body text-label-md">Start Timer</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Linked DIY Recipe Snapshot -->
+      <section class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+        <div class="flex items-center justify-between">
+          <span data-design-text-token="label-md" class="font-body text-label-md text-light-primary">Using: Rosemary &amp; Jojoba Mist v2</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">3 uses left</span>
+        </div>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+          Steeped rosemary infusion + 4 drops jojoba oil. Shake gently before misting.
+        </p>
+      </section>
+
+    </main>
+
+    <!-- Bottom Task Action -->
+    <footer class="px-page-margin pt-gutter-md">
+      <button type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+        <span data-design-text-token="label-lg" class="font-body text-label-lg">Next: Gentle Shampoo Wash</span>
+        <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
+      </button>
+    </footer>
+
+  </div>
+
+  <script>
+    let running = false;
+    let seconds = 300;
+    let intervalId = null;
+
+    function toggleTimer() {
+      running = !running;
+      const label = document.getElementById('timer-btn-label');
+      if (running) {
+        label.textContent = 'Pause';
+        intervalId = setInterval(() => {
+          if (seconds > 0) {
+            seconds -= 1;
+            const m = String(Math.floor(seconds / 60)).padStart(2, '0');
+            const s = String(seconds % 60).padStart(2, '0');
+            document.getElementById('timer-display').textContent = `${m}:${s}`;
+          }
+        }, 1000);
+      } else {
+        label.textContent = 'Resume';
+        clearInterval(intervalId);
+      }
+    }
+
+    (function () {
+      const main = document.querySelector('main');
+      if (!main) return;
+      let dir = 'right';
+      try { dir = sessionStorage.getItem('rn_nav_dir') || 'right'; sessionStorage.removeItem('rn_nav_dir'); } catch (e) {}
+      main.classList.add(dir === 'left' ? 'rn-enter-left' : 'rn-enter-right');
+      document.addEventListener('click', (e) => {
+        const a = e.target.closest('a[href]');
+        if (!a) return;
+        const href = a.getAttribute('href');
+        if (!href || href.startsWith('#') || href.startsWith('http')) return;
+        e.preventDefault();
+        const nextDir = (a.getAttribute('aria-label') || '').startsWith('Back') ? 'left' : 'right';
+        try { sessionStorage.setItem('rn_nav_dir', nextDir); } catch (err) {}
+        main.style.transition = 'transform 0.14s ease-out, opacity 0.14s ease-out';
+        main.style.opacity = '0';
+        main.style.transform = nextDir === 'left' ? 'translateX(18px)' : 'translateX(-18px)';
+        setTimeout(() => { window.location.href = href; }, 135);
+      });
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,378 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Care Nook — Body &amp; Trim Intervals</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="61b7a5ec5cfa55ab===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#3C1831',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#552D47',
+        'light-on-primary-container': '#CA95B4',
+        'light-secondary': '#406658',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C2ECDA',
+        'light-on-secondary-container': '#466C5E',
+        'light-tertiary': '#152A06',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#2A401A',
+        'light-on-tertiary-container': '#92AC7B',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FEF9F2',
+        'light-on-background': '#1D1C17',
+        'light-surface': '#FEF9F2',
+        'light-surface-dim': '#DED9D3',
+        'light-surface-bright': '#FEF9F2',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8F3EC',
+        'light-surface-container': '#F2EDE6',
+        'light-surface-container-high': '#ECE7E1',
+        'light-surface-container-highest': '#E7E2DB',
+        'light-on-surface': '#1D1C17',
+        'light-surface-variant': '#EFDEE5',
+        'light-on-surface-variant': '#4F4449',
+        'light-outline': '#81747A',
+        'light-outline-variant': '#D2C2C9',
+        'light-inverse-surface': '#32302C',
+        'light-inverse-on-surface': '#F5F0E9',
+        'light-inverse-primary': '#EEB6D7',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#EEB6D7',
+        'dark-on-primary': '#4A233D',
+        'dark-primary-container': '#552D47',
+        'dark-on-primary-container': '#CA95B4',
+        'dark-secondary': '#A6CFBF',
+        'dark-on-secondary': '#0F372B',
+        'dark-secondary-container': '#284E41',
+        'dark-on-secondary-container': '#95BEAE',
+        'dark-tertiary': '#B4CF9C',
+        'dark-on-tertiary': '#213611',
+        'dark-tertiary-container': '#2A401A',
+        'dark-on-tertiary-container': '#92AC7B',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141310',
+        'dark-on-background': '#E7E2DB',
+        'dark-surface': '#141310',
+        'dark-surface-dim': '#141310',
+        'dark-surface-bright': '#3B3934',
+        'dark-surface-container-lowest': '#0F0E0A',
+        'dark-surface-container-low': '#1D1C17',
+        'dark-surface-container': '#21201B',
+        'dark-surface-container-high': '#2B2A26',
+        'dark-surface-container-highest': '#363530',
+        'dark-on-surface': '#E7E2DB',
+        'dark-surface-variant': '#4F4449',
+        'dark-on-surface-variant': '#D2C2C9',
+        'dark-outline': '#9B8D93',
+        'dark-outline-variant': '#4F4449',
+        'dark-inverse-surface': '#E7E2DB',
+        'dark-inverse-on-surface': '#32302C',
+        'dark-inverse-primary': '#7D506C',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"PT Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'headline-sm': ['17px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&amp;family=PT+Sans:wght@400;700&amp;family=PT+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+      font-variation-settings: 'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+    }
+    [hidden] { display: none !important; }
+    @view-transition { navigation: auto; }
+    @keyframes rnSlideInRight { from { opacity: 0; transform: translateX(22px); } to { opacity: 1; transform: translateX(0); } }
+    @keyframes rnSlideInLeft { from { opacity: 0; transform: translateX(-22px); } to { opacity: 1; transform: translateX(0); } }
+    main.rn-enter-right { animation: rnSlideInRight 0.24s cubic-bezier(0.22, 1, 0.36, 1) both; }
+    main.rn-enter-left { animation: rnSlideInLeft 0.24s cubic-bezier(0.22, 1, 0.36, 1) both; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-[390px] mx-auto bg-light-surface flex flex-col pb-gutter-xl">
+
+    <!-- Contextual Header -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-md flex items-center justify-between border-b border-light-outline-variant bg-light-surface-container-lowest">
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../ritual-nook-care/RitualNookCare.html" aria-label="Back to Care" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">arrow_back</span>
+        </a>
+        <div>
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-primary block leading-none">Care Intervals</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Last done &amp; upcoming reminders</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 px-page-margin pt-gutter-lg flex flex-col gap-section">
+
+      <!-- Hair Trim & Growth Tracker -->
+      <section class="flex flex-col gap-gutter-sm" aria-label="Hair trim schedule">
+        <div class="flex items-center justify-between">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary">Hair Trim &amp; Growth</h1>
+          <span data-design-text-token="label-md" class="font-body text-label-md px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container">Goal: Grow out</span>
+        </div>
+
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-md">
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <div class="bg-light-surface-container-low rounded p-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant block">Last Trim</span>
+              <span id="trim-last-date" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface tabular-nums">Oct 10</span>
+            </div>
+            <div class="bg-light-surface-variant rounded p-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-primary block">Next Trim Due</span>
+              <span id="trim-next-date" data-design-text-token="label-lg" class="font-body text-label-lg text-light-primary tabular-nums">Jan 10 (27d left)</span>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface">Trim interval</span>
+            <div class="grid grid-cols-4 gap-gutter-xs" role="group" aria-label="Select hair trim interval">
+              <button type="button" onclick="setTrimInterval(42, &#39;Nov 21&#39;, this)" class="trim-btn py-gutter-xs rounded bg-light-surface-container-low text-light-on-surface border border-light-outline-variant">
+                <span data-design-text-token="label-md" class="font-body text-label-md">6 wks</span>
+              </button>
+              <button type="button" onclick="setTrimInterval(60, &#39;Dec 10&#39;, this)" class="trim-btn py-gutter-xs rounded bg-light-surface-container-low text-light-on-surface border border-light-outline-variant">
+                <span data-design-text-token="label-md" class="font-body text-label-md">2 mo</span>
+              </button>
+              <button type="button" aria-pressed="true" onclick="setTrimInterval(90, &#39;Jan 10 (27d left)&#39;, this)" class="trim-btn py-gutter-xs rounded bg-light-primary text-light-on-primary border border-light-primary">
+                <span data-design-text-token="label-md" class="font-body text-label-md">3 mo</span>
+              </button>
+              <button type="button" onclick="setTrimInterval(120, &#39;Feb 10 (58d left)&#39;, this)" class="trim-btn py-gutter-xs rounded bg-light-surface-container-low text-light-on-surface border border-light-outline-variant">
+                <span data-design-text-token="label-md" class="font-body text-label-md">4 mo</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs border-t border-light-outline-variant">
+            <label class="flex items-center gap-gutter-sm cursor-pointer">
+              <input type="checkbox" checked class="w-5 h-5 rounded-sm text-light-primary border-light-outline focus:ring-light-primary">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Remind 3 days before</span>
+            </label>
+            <button type="button" onclick="logTrimToday()" class="px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary shrink-0">
+              <span data-design-text-token="label-md" class="font-body text-label-md">Log Trim Today</span>
+            </button>
+          </div>
+        </article>
+      </section>
+
+      <!-- Body Hair Removal (Shave vs Wax per Area) -->
+      <section class="flex flex-col gap-gutter-sm" aria-label="Body hair removal intervals">
+        <div>
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Body Care by Area</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+            Each area keeps its own method and repeat interval.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <!-- Underarms -->
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <div>
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Underarms</h3>
+                <p id="underarm-status" data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary">Last: Dec 11 • Due Today (every 3d)</p>
+              </div>
+              <div class="inline-flex rounded bg-light-surface-container-low p-0.5 border border-light-outline-variant" role="group" aria-label="Underarms method">
+                <button type="button" onclick="setAreaMethod(&#39;underarm&#39;, &#39;Shave&#39;, 3, &#39;Dec 11&#39;, &#39;Due Today&#39;, this)" class="px-gutter-sm py-gutter-xs rounded-sm bg-light-primary text-light-on-primary">
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm">Shave</span>
+                </button>
+                <button type="button" onclick="setAreaMethod(&#39;underarm&#39;, &#39;Wax&#39;, 14, &#39;Dec 11&#39;, &#39;Dec 25&#39;, this)" class="px-gutter-sm py-gutter-xs rounded-sm text-light-on-surface-variant">
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm">Wax</span>
+                </button>
+              </div>
+            </div>
+            <div class="flex items-center justify-between pt-gutter-xs border-t border-light-outline-variant">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Reminder: Morning 8:00 AM</span>
+              <button type="button" onclick="logAreaDone(&#39;underarm&#39;, this)" class="px-gutter-md py-gutter-xs rounded bg-light-surface-container-low text-light-primary border border-light-outline-variant">
+                <span data-design-text-token="label-md" class="font-body text-label-md">Log Done</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Arms -->
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <div>
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Arms</h3>
+                <p id="arms-status" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Last: Nov 28 • Next: Dec 19 (every 21d)</p>
+              </div>
+              <div class="inline-flex rounded bg-light-surface-container-low p-0.5 border border-light-outline-variant" role="group" aria-label="Arms method">
+                <button type="button" onclick="setAreaMethod(&#39;arms&#39;, &#39;Shave&#39;, 5, &#39;Nov 28&#39;, &#39;Due Today&#39;, this)" class="px-gutter-sm py-gutter-xs rounded-sm text-light-on-surface-variant">
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm">Shave</span>
+                </button>
+                <button type="button" onclick="setAreaMethod(&#39;arms&#39;, &#39;Wax&#39;, 21, &#39;Nov 28&#39;, &#39;Dec 19&#39;, this)" class="px-gutter-sm py-gutter-xs rounded-sm bg-light-primary text-light-on-primary">
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm">Wax</span>
+                </button>
+              </div>
+            </div>
+            <div class="flex items-center justify-between pt-gutter-xs border-t border-light-outline-variant">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Reminder: 1 day before</span>
+              <button type="button" onclick="logAreaDone(&#39;arms&#39;, this)" class="px-gutter-md py-gutter-xs rounded bg-light-surface-container-low text-light-primary border border-light-outline-variant">
+                <span data-design-text-token="label-md" class="font-body text-label-md">Log Done</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Legs -->
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <div>
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Legs</h3>
+                <p id="legs-status" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Last: Nov 25 • Next: Dec 23 (every 28d)</p>
+              </div>
+              <div class="inline-flex rounded bg-light-surface-container-low p-0.5 border border-light-outline-variant" role="group" aria-label="Legs method">
+                <button type="button" onclick="setAreaMethod(&#39;legs&#39;, &#39;Shave&#39;, 4, &#39;Nov 25&#39;, &#39;Due Today&#39;, this)" class="px-gutter-sm py-gutter-xs rounded-sm text-light-on-surface-variant">
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm">Shave</span>
+                </button>
+                <button type="button" onclick="setAreaMethod(&#39;legs&#39;, &#39;Wax&#39;, 28, &#39;Nov 25&#39;, &#39;Dec 23&#39;, this)" class="px-gutter-sm py-gutter-xs rounded-sm bg-light-primary text-light-on-primary">
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm">Wax</span>
+                </button>
+              </div>
+            </div>
+            <div class="flex items-center justify-between pt-gutter-xs border-t border-light-outline-variant">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Reminder: 1 day before</span>
+              <button type="button" onclick="logAreaDone(&#39;legs&#39;, this)" class="px-gutter-md py-gutter-xs rounded bg-light-surface-container-low text-light-primary border border-light-outline-variant">
+                <span data-design-text-token="label-md" class="font-body text-label-md">Log Done</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+  </div>
+
+  <script>
+    function setTrimInterval(days, nextLabel, btn) {
+      document.querySelectorAll('.trim-btn').forEach((b) => {
+        const active = b === btn;
+        b.setAttribute('aria-pressed', active ? 'true' : 'false');
+        b.classList.toggle('bg-light-primary', active);
+        b.classList.toggle('text-light-on-primary', active);
+        b.classList.toggle('border-light-primary', active);
+        b.classList.toggle('bg-light-surface-container-low', !active);
+        b.classList.toggle('text-light-on-surface', !active);
+        b.classList.toggle('border-light-outline-variant', !active);
+      });
+      document.getElementById('trim-next-date').textContent = nextLabel;
+    }
+
+    function logTrimToday() {
+      document.getElementById('trim-last-date').textContent = 'Dec 14 (Today)';
+      document.getElementById('trim-next-date').textContent = 'Mar 14 (90d)';
+    }
+
+    function setAreaMethod(area, method, days, lastDate, nextDate, btn) {
+      const group = btn.parentElement;
+      group.querySelectorAll('button').forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle('bg-light-primary', active);
+        b.classList.toggle('text-light-on-primary', active);
+        b.classList.toggle('text-light-on-surface-variant', !active);
+      });
+      document.getElementById(`${area}-status`).textContent = `Last: ${lastDate} • Next: ${nextDate} (every ${days}d)`;
+    }
+
+    function logAreaDone(area, btn) {
+      document.getElementById(`${area}-status`).textContent = 'Logged Today (Dec 14) • Next updated';
+      const label = btn.querySelector('span');
+      label.textContent = 'Done Today';
+      btn.classList.remove('bg-light-surface-container-low', 'text-light-primary');
+      btn.classList.add('bg-light-secondary-container', 'text-light-on-secondary-container');
+    }
+
+    (function () {
+      const main = document.querySelector('main');
+      if (!main) return;
+      let dir = 'right';
+      try { dir = sessionStorage.getItem('rn_nav_dir') || 'right'; sessionStorage.removeItem('rn_nav_dir'); } catch (e) {}
+      main.classList.add(dir === 'left' ? 'rn-enter-left' : 'rn-enter-right');
+      document.addEventListener('click', (e) => {
+        const a = e.target.closest('a[href]');
+        if (!a) return;
+        const href = a.getAttribute('href');
+        if (!href || href.startsWith('#') || href.startsWith('http')) return;
+        e.preventDefault();
+        const nextDir = (a.getAttribute('aria-label') || '').startsWith('Back') ? 'left' : 'right';
+        try { sessionStorage.setItem('rn_nav_dir', nextDir); } catch (err) {}
+        main.style.transition = 'transform 0.14s ease-out, opacity 0.14s ease-out';
+        main.style.opacity = '0';
+        main.style.transform = nextDir === 'left' ? 'translateX(18px)' : 'translateX(-18px)';
+        setTimeout(() => { window.location.href = href; }, 135);
+      });
+    })();
+  </script>
+
+
+</body></html>

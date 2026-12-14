@@ -1,0 +1,6 @@
+{
+  "name": "Care Nook",
+  "description": "Private skin, scalp, and body care ritual tracker with DIY apothecary recipes, guided timers, interval reminders, and a local photo journal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
